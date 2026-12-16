@@ -1,5 +1,6 @@
-import pandas as pd
-from pathlib import Path
-import matplotlib.pyplot as plt
-from scipy.stats import pearsonr
-import numpy as np
+pandas
+numpy
+matplotlib
+pathlib
+scipy
+os
